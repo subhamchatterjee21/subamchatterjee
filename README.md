@@ -1,4 +1,3 @@
-# subamchatterjee
 Hi there, I'm Subam Chatterjee 👋
 
 I am an AI Engineer specializing in production-grade Agentic AI systems, Responsible AI guardrails, and scalable AWS cloud architectures. Currently, I architect multi-agent workflows serving 3.3M+ users at Praeferre, ensuring low-latency responses (~3s) with enterprise-grade security and compliance (DPDP, GDPR).
@@ -21,9 +20,10 @@ Because my production and research repositories are proprietary, here is a snaps
 
 📌 Top Public Repositories to Explore
 
-1. ZePark — Computer vision vehicle and parking slot detection using YOLOv8 & OpenCV (Winner, Govt. of India IDE Boot Camp 2024; Top 1% Finalist, IIT Bombay Action Plan).
-2. Yield Smart — AI farming assistant for crop recommendation achieving a 97% F1-score with Random Forest.
-3. Toxic-Text Detector — End-to-end NLP & RAG governance pipeline using Streamlit, FAISS, and LangChain (95% retrieval accuracy).
+1. ZePark - Computer vision vehicle and parking slot detection using YOLOv8 & OpenCV (Winner, Govt. of India IDE Boot Camp 2024; Top 1% Finalist, IIT Bombay Action Plan).
+2. Yield Smart - AI farming assistant for crop recommendation achieving a 97% F1-score with Random Forest.
+3. Toxic-Text Detector - End-to-end NLP & RAG governance pipeline using Streamlit, FAISS, and LangChain (95% retrieval accuracy).
+4. Smart-PDF-Reader - User-friendly application leverages the power of Streamlit and Google AI to transform your PDFs into an interactive Faiss knowledge base.
 
 📫 Connect With Me 
    Ph. No - 9674981714
